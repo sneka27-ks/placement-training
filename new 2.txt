@@ -1,0 +1,42 @@
+27/12/25
+1)
+#include <stdio.h>
+
+int main()
+{
+     int a,b;
+     scanf("%d%d",&a,&b);
+     if(a>b)
+     {
+       printf("A is greater");
+     else
+     {
+         printf("B is greater");
+     }
+     
+
+    return 0;
+}
+output:
+5 10
+B is greater
+
+2)
+#include <stdio.h>
+
+int main()
+{
+     int a;
+     scanf("%d",&a);
+     if(a>0)
+     {
+       printf("A is positive ");
+     }
+     else
+     {
+         printf("B is negative");
+     }
+     
+
+    return 0;
+}

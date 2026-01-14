@@ -1,0 +1,708 @@
+26/12/25
+1)
+#include <stdio.h>
+
+int main()                  
+{
+    int value =12345;                ---->12345
+    printf("%3d",value);
+}
+
+2)
+#include <stdio.h>
+
+int main()
+{
+    float cgpa;
+    int width;
+    scanf("%d%f",&width,&cgpa);
+    printf("this is my cgpa %.*f",width,cgpa);      ----> 4....9.8   this is my cgpa 9.8000
+    return 0;
+}
+3)
+#include <stdio.h>
+
+int main()
+{
+    float cgpa;
+    int width;
+    scanf("%d%f",&width,&cgpa);
+    printf("this is my cgpa %011.*f",width,cgpa);           -----. 4...9.8  this is my cgpa 000009.8000
+    return 0;
+}
+
+increment
+
+pre
+1)
+#include <stdio.h>
+
+int main()
+{                                   ----> 6
+    int a=5;
+    printf("%d\n",++a);
+}
+post
+1)
+#include <stdio.h>
+
+int main()
+{
+    int a=5;
+    printf("%d\n",a++);           ------> 5
+
+}
+2)
+#include <stdio.h>
+
+int main()
+{
+    int a=5;            
+    printf("%d\n",a++);
+    printf("%d",a);              -----> 5
+	                                    6
+}
+decreament
+pre
+1)
+#include <stdio.h>
+
+int main()
+{
+    int a=5;                         ---> 4
+    printf("%d\n",--a);
+    printf("%d",a);
+}
+post1)
+#include <stdio.h>
+
+int main()
+{                                           ------> 5
+    int a=5;                                         4
+    printf("%d\n",a--);
+    printf("%d",a);
+}
+
+7)
+#include <stdio.h>
+
+int main()
+{
+
+    int a=47,b=48;
+    printf("%d",(a&b));             ------>32
+    return 0;
+}
+8)
+#include <stdio.h>
+
+int main()
+{
+                                            --->63
+    int a=47,b=48;
+    printf("%d",(a|b));
+    return 0;
+}
+9)
+#include <stdio.h>
+
+int main()
+{
+
+    float a,b;
+    scanf("%f%f",&a,&b);
+    printf("%.2f\n",a);
+    printf("%.2f",b);             ----->9.8   9.5   9.80   9.50
+    return 0;
+}
+
+10)
+
+-----------------------------------------------------------------------------------------------------------------------------------------------
+1.
+#include <stdio.h>
+
+int main()
+{
+    int value=12345;
+    printf("%3d",value);
+
+    return 0;
+}
+output:
+12345
+
+2.
+#include <stdio.h>
+
+int main()
+{
+    float n;
+    scanf("%f",&n);
+    printf("this is my number %.3f",n);
+
+    return 0;
+}
+output:
+9.8
+this is my number 9.800
+
+3.
+#include <stdio.h>
+
+int main()
+{
+    long double n;
+    scanf("%Lf",&n);
+    printf("this is my number %.32Lf",n);
+
+    return 0;
+}
+output:
+9.8
+this is my number 9.80000000000000000017347234759768
+
+4.
+#include <stdio.h>
+
+int main()
+{
+    float cgpa;
+    int width; //5
+    scanf("%d%f",&width,&cgpa);
+    printf("this is my cgpa %010.*f",width,cgpa);
+
+    return 0;
+}
+output:
+5
+9.8
+this is my cgpa 0009.80000
+
+5.
+#include <stdio.h>
+
+int main()
+{
+    float cgpa;
+    int width; //5
+    scanf("%d%f",&width,&cgpa);
+    printf("this is my cgpa %011.*f",width,cgpa);
+
+    return 0;
+}
+output:
+4
+7.5
+this is my cgpa 000007.5000
+
+6.
+#include <stdio.h>
+
+int main()
+{
+    float cgpa;
+    int width; //5
+    scanf("%d%f",&width,&cgpa);
+    printf("this is my cgpa %.*f",width,cgpa);
+
+    return 0;
+}
+output:
+5
+9.8
+this is my cgpa 9.80000
+
+7.
+#include <stdio.h>
+
+int main()
+{
+    float data=3.45;
+    
+    printf("%07.3f",data);
+
+    return 0;
+}
+output:
+003.450
+
+8.
+#include <stdio.h>
+
+int main()
+{
+    float data=3.45;
+    
+    printf("%7.3f",data);
+
+    return 0;
+}
+output:
+  3.450
+
+9.
+#include <stdio.h>
+
+int main()
+{
+    int a=5;
+    printf("%d",++a);
+    return 0;
+}
+output:
+6
+
+10.
+#include <stdio.h>
+
+int main()
+{
+    int a=5;
+    printf("%d",a++);
+    return 0;
+}
+output:
+5
+
+11.
+#include <stdio.h>
+
+int main()
+{
+    int a=5;
+    printf("%d\n",a++);
+    printf("%d",a);
+    return 0;
+}
+output:
+5
+6
+
+12.
+#include <stdio.h>
+
+int main()
+{
+    int a=5;
+    printf("%d\n",a--);
+    printf("%d",a);
+    return 0;
+}
+output:
+5
+4
+
+13.
+#include <stdio.h>
+
+int main()
+{
+    int a=5;
+    printf("%d",--a);
+    return 0;
+}
+output:
+4
+
+14.
+#include <stdio.h>
+
+int main()
+{
+    int a=5;
+    char var='Z';
+    double cpa=7.8;
+    printf("the size is %d\n",sizeof(int));
+    printf("the size is %d\n",sizeof(char));
+    printf("the size is %d",sizeof(double));
+    return 0;
+}
+output:
+the size is 4
+the size is 1
+the size is 8
+
+15.
+#include <stdio.h>
+
+int main()
+{
+    int a=5;
+    char var='Z';
+    double cpa=7.8;
+    printf("the size is %d\n",sizeof(a));
+    printf("the size is %d\n",sizeof(var));
+    printf("the size is %d",sizeof(cpa));
+    return 0;
+}
+output:
+the size is 4
+the size is 1
+the size is 8
+
+
+16.
+#include <stdio.h>
+
+int main()
+{
+    int a=22;
+    char var='Z';
+    double cpa=7.8;
+    printf("%f",a/7);
+   
+    return 0;
+}
+output:
+0.000000
+
+17.
+#include <stdio.h>
+
+int main()
+{
+    int a=22;
+    char var='Z';
+    double cpa=7.8;
+    printf("%f",(float)(a/7));
+   
+    return 0;
+}
+output:
+3.000000
+
+18.
+#include <stdio.h>
+
+int main()
+{
+    int a=22;
+    char var='Z';
+    double cpa=7.8;
+    printf("%f",(float)a/7);
+   
+    return 0;
+}
+output:
+3.142857
+
+19.
+#include <stdio.h>
+
+int main()
+{
+    float cgpa=9.856;
+    printf("%d",cgpa);
+   
+    return 0;
+}
+output:
+340744184
+
+20.
+#include <stdio.h>
+
+int main()
+{
+    float cgpa=9.856;
+    printf("%d",(int)cgpa);
+   
+    return 0;
+}
+output:
+9
+
+21.
+#include <stdio.h>
+
+int main()
+{
+    int a=10,b=20;
+    printf("%d\n",a+b);
+    printf("%d\n",a-b);
+    printf("%d\n",a*b);
+    printf("%d\n",a/b);
+    printf("%d\n",a%b);
+   
+    return 0;
+}
+output:
+30
+-10
+200
+0
+10
+
+
+22.
+#include <stdio.h>
+
+int main()
+{
+    int a=10,b=20;
+    printf("%d\n",a==b);
+    printf("%d\n",a!=b);
+    printf("%d\n",a>b);
+    printf("%d\n",a<b);
+    printf("%d\n",a>=b);
+    printf("%d\n",a<=b);
+    return 0;
+}
+output:
+0
+1
+0
+1
+0
+1
+
+
+23.
+#include <stdio.h>
+
+int main()
+{
+    int a=10,b=20;
+    a=b;
+    printf("%d\n",a);
+    printf("%d",b);
+    return 0;
+}
+output:
+20
+20
+
+24.
+#include <stdio.h>
+
+int main()
+{
+    int a=10,b=20;
+    printf("%d\n",a=b);
+    printf("%d\n",a+=b);
+    printf("%d\n",a-=b);
+    printf("%d\n",a*=b);
+    printf("%d\n",a/=b);
+    printf("%d\n",a%=b);
+    return 0;
+}
+output:
+20
+40
+20
+400
+20
+0
+
+
+25.
+#include <stdio.h>
+
+int main()
+{
+    int a=10,b=20;
+    a=b;
+    printf("%d\n",a);
+    printf("%d\n",b);
+    a+=b;
+    printf("%d\n",a);
+   
+    return 0;
+}
+output:
+20
+20
+40
+
+
+26.
+#include <stdio.h>
+
+int main()
+{
+    int a=10,b=20;
+    printf("%d",(a>b)&&(a<=b));
+    return 0;
+}
+output:
+0
+
+27.
+#include <stdio.h>
+
+int main()
+{
+    int a=10,b=20;
+    printf("%d",(a<b)&&(a<=b)&&(a!=b));
+    return 0;
+}
+output:
+1
+
+28.
+#include <stdio.h>
+
+int main()
+{
+    int a=10,b=20;
+    printf("%d",(a>b)||(a>=b)||(a!=b));
+    return 0;
+}
+output:
+1
+
+29.
+#include <stdio.h>
+
+int main()
+{
+    int a=10,b=20;
+    printf("%d",!(a!=b));
+    return 0;
+}
+output:
+0
+
+30.
+#include <stdio.h>
+
+int main()
+{
+    int a=10,b=20;
+    printf("%d",!(a>b));
+    return 0;
+}
+output:
+1
+
+31.
+#include <stdio.h>
+
+int main()
+{
+    int a=12,b=24;
+    printf("%d",a&b);
+    return 0;
+}
+output:
+8
+
+32.
+#include <stdio.h>
+
+int main()
+{
+    int a=69,b=93;
+    printf("%d",a|b);
+    return 0;
+}
+output:
+93
+
+33.
+#include <stdio.h>
+
+int main()
+{
+    int a=12;
+    printf("%d",~a);
+    return 0;
+}
+output:
+-13
+
+34.
+#include <stdio.h>
+
+int main()
+{
+    int a=-12;
+    printf("%d",~a);
+    return 0;
+}
+output:
+11
+
+35.
+#include <stdio.h>
+
+int main()
+{
+    int a=10,b=20;
+    printf("%d",a^b);
+    return 0;
+}
+output:
+30
+
+36.
+#include <stdio.h>
+#include<limits.h>
+int main()
+{
+    printf("%d",INT_MAX);
+    return 0;
+}
+OUTPUT:
+2147483647
+
+37.
+#include <stdio.h>
+#include<limits.h>
+int main()
+{
+    printf("%d",UINT_MAX);
+    return 0;
+}
+OUTPUT:'
+-1
+
+38.
+
+#include <stdio.h>
+#include<limits.h>
+int main()
+{
+    printf("%d",INT_MIN);
+    return 0;
+}
+OUTPUT:
+-2147483648
+
+39.
+
+#include <stdio.h>
+#include<limits.h>
+int main()
+{
+    int a=10,b=2;
+    printf("%d",a>>b);
+    return 0;
+}
+OUTPUT:
+2
+
+40.
+
+#include <stdio.h>
+int main()
+{
+    int a=10,b=2;
+    printf("%d",a<<b);
+    return 0;
+}
+OUTPUT:
+40
+
+41.
+#include <stdio.h>
+
+int main()
+{
+    int a=12,b=2;
+    (a>b)?printf("a is greater"):printf("b is greater");
+    return 0;
+}
+output:
+a is greater

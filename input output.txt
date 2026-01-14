@@ -1,0 +1,267 @@
+  24/12/25
+1)
+#include <stdio.h>
+
+void main()
+{
+   printf("hello world");              
+}
+
+2)
+#include <stdio.h>
+
+void main()
+{
+    //print hello world
+   printf("hello world");
+} ---> single line command line
+
+
+3)
+#include <stdio.h>
+#define pi 3.14
+
+void main()
+{
+    //print hello world
+   printf("hello world");
+}
+
+4)#include <stdio.h>
+#define pi 3.14
+int age =18;
+
+void main()
+{
+    //print hello world
+   printf("hello world");
+}
+
+4)
+#include <stdio.h>
+#define pi 3.14
+int age =18;
+
+void main()
+{                                       ------> 18
+    //print hello world
+   printf("%d",age);
+}
+ 5)
+ #include <stdio.h>
+#define pi 3.14
+int N = 10;
+
+int main()
+{
+    N = 20;
+   printf("%d",N);              -----> 20
+   return 0;
+}
+
+6)
+#include<stdio.h>
+int main()
+{
+    int age;
+    printf("your age is %d",age);       ------>your age is 32765
+    return 0;
+}
+7)
+#include<stdio.h>
+int main()
+{
+    int age;
+    scanf("%d",&age);
+    printf("your age is %d",age);     -----> 20..... your age is 20
+    return 0;
+}
+
+8)
+#include<stdio.h>
+int main(){
+    float mark;
+    scanf("%f",&mark);
+    printf("mark is %.2f",mark);   -----> 8.....mark is 8.00
+    return 0;
+}
+
+9)
+#include<stdio.h>
+int main(){
+    char var;
+    scanf("%c",&var);
+    printf("the given var is %c",var);     ------> 48 ..... the given var is 48
+    return 0;
+}
+
+10)
+#include<stdio.h>
+int main(){
+    int score1,score2,score3;
+    scanf("%d%d%d",&score1,&score2,&score3);
+    printf("%d %d %d",score1,score2,score3);   ------> 7 8 9 ..... 7 8 9 
+    return 0;
+}
+
+11)
+#include<stdio.h>
+int main()
+{
+    int a,b;
+    char ch1,ch2;
+    float f1,f2;
+    scanf("%d %d %c %c %f %f",&a,&b,&ch1,&ch2,&f1,&f2);  ------> 47 48 12 8 9....47 48 1 2 8.000000 9.000000
+    printf("%d %d %c %c %f %f",a,b,ch1,ch2,f1,f2);
+}
+
+12)
+#include<stdio.h>
+int main()
+{
+    int a='D';
+    printf("%d",a);  ----> 68
+}
+
+13)
+#include<stdio.h>
+int main()
+{
+    int a='D';
+    printf("%c",a);  ----> D
+}
+
+14)
+#include<stdio.h>
+int main()
+{                                                                   -------> Let's learn c program and " Boost Your career...!
+    printf("Let's learn C program and \"Boost Your career...!\"");
+}
+
+15)
+#include <stdio.h>
+
+void main() {
+     
+     int num1,num2,num3;
+     char ch;
+     float cgpa;
+     scanf("%d%d%d %c %f",&num1,&num3,&num2,&ch,&cgpa);          -------> 47 48 17 12 8....47 48 17   char is 1     float is 2.000000
+     printf("%d %d %d",num1,num2,num3);
+     printf("\nchar is %c",ch);
+     printf("\nFloat is %f",cgpa);
+     
+}
+16)1.
+include <stdio.h>
+
+void main() {
+   printf("HELLO WORLD");
+    }
+OUTPUT:
+HELLO WORLD
+
+2.
+#include <stdio.h>
+void main() {
+    int age=20;
+    printf("This is my age:");
+    printf("age is %d",age);
+    }
+OUTPUT:
+This is my age:age is 20
+
+3.
+#include <stdio.h>
+
+void main() {
+    char var;
+    scanf("%c",&var);
+    printf("var is %c",var);
+    
+}
+OUTPUT:
+A
+var is A
+
+
+4.
+#include<stdio.h>
+void main()
+{
+  printf("this is @#$%^&");
+}
+OUTPUT:
+this is @#$%^&
+
+
+5.
+/*
+    hello world program
+    placement training
+    24-12-2025
+*/
+#include<stdio.h>
+#define PI 3.14
+int N=10; //global var
+int main()
+{
+    N=20;  //local
+    printf("%d",N);
+    return 0;
+}
+
+6.
+// Online C compiler to run C program online
+#include <stdio.h>
+
+void main() {
+     
+     int num1,num2,num3;
+     char ch;
+     float cgpa;
+     scanf("%d%d%d %c %f",&num1,&num3,&num2,&ch,&cgpa);
+     printf("%d %d %d",num1,num2,num3);
+     printf("char is %c",ch);
+     printf("Float is %f",cgpa);
+     
+}
+
+7.
+#include <stdio.h>
+
+int main()
+{
+    int a='A';
+    printf("%d",a);
+
+    return 0;
+}
+OUTPUT:
+65
+
+8.
+#include <stdio.h>
+
+int main()
+{
+    char a=10;
+    printf("%d",a);
+
+    return 0;
+}
+OUTPUT:
+10
+
+9.
+#include <stdio.h>
+
+void main()
+{
+        printf("Let's learn C program and \"Boost your career ...!");
+    
+}
+
+
+
+ 
